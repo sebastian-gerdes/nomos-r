@@ -1,0 +1,20 @@
+Package: nomos
+Title: Read Nomos Task Manager Snapshots
+Version: 0.1.0
+Authors@R: person("Nomos", "Contributors", role = c("aut", "cre"),
+    email = "maintainer@example.org")
+Description: Read local SQLite snapshots exported by the Nomos Android
+    task manager. Retrieve current task records and historical task
+    states as two linked tibbles without modifying the snapshot.
+License: MPL-2.0
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports: cli, DBI, jsonlite, RSQLite, tibble
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+NeedsCompilation: no
+Packaged: 2026-12-27 05:57:48 UTC; agent
+Author: Nomos Contributors [aut, cre]
+Maintainer: Nomos Contributors <maintainer@example.org>

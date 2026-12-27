@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+.DStore
+._*
+.Spotlight-V100/
+.Trashes/
+
+# R workspaces, history and local settings
+*.[Rr][Dd][Aa][Tt][Aa]
+.Rhistory
+.Rapp.history
+.Renviron
+.Ruserdata
+
+# RStudio
+*.Rproj
+.Rproj.user/
+
+# R package builds and checks
+/*.Rcheck/
+/nomos_*.tar.gz
+/nomos_*.tgz
+/nomos_*.zip
